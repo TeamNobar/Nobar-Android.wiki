@@ -75,9 +75,9 @@ View 이름의 축약하여 Camel Case로 변환한 것을 Prefix로 사용한�
 #### 2.1.2. 예시
 
 ```xml
-@+id/tvLogin
-@+id/etPassword
-@+id/btnLogin
+@+id/textLogin
+@+id/editPassword
+@+id/buttonLogin
 ```
 
 <br>
