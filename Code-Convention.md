@@ -64,25 +64,25 @@ Reformat Code (Ctrl+Alt+L) : 코드의 Kotlin Style Guide를 적용하여 Code�
 
 2. Resource Naming Convention
 2.1. ID
-View 이름의 Pascal Case를 축약하여 Snake Case로 변환한 것을 Prefix로 사용한다.
+View 이름의 축약하여 Camel Case로 변환한 것을 Prefix로 사용한다.
 
 2.1.1. Prefix
 <WHAT>_<DESCRIPTION>
 
 View	Prefix
-TextView	tv_
-ImageView	iv_
-EditText	et
-Button, ImageButton	btn_
-Toolbar	tb_
-ConstraintLayout	cl_
-LinearLayout	ll_
-BottomNavigationView	bnv_
+TextView	textId
+ImageView	imageId
+EditText	editId
+Button, ImageButton	buttonId
+Toolbar	toolBarId
+ConstraintLayout	layoutId
+LinearLayout	layoutId
+BottomNavigationView	bottomNavigationId
 ..	..
 2.1.2. 예시
-@+id/tv_login
-@+id/et_password
-@+id/btn_login
+@+id/textLogin
+@+id/etPassword
+@+id/btnLogin
 
 2.2. Layout
 Layout의 xml 파일의 이름은 .kt .java의 Pascal Case를 Snake Case로 변환하여 사용한다.
@@ -123,12 +123,12 @@ menu_
 
 
 2.5. Color
-Color의 이름은 Camel Case를 이용해 작성하되, [사이트](https://chir.ag/projects/name-that-color/#6195ED)를 참고해 Color를 직관적으로 연상할 수 있는 이름을 사용한다.
+Color의 이름은 Camel Case를 이용해 작성하되, [사이트](https://chir.ag/projects/name-that-color/#6195ED)를 참고해 Color를 직관적으로 연상할 수 있는 이름 + RGB 이름을 붙여준다. 이때 중복일 경우 두 글자로만 작성해준다.
 
 2.5.1. 예시
-<color name="black">#FF000000</color>
-<color name="white">#FFFFFFFF</color>
-<color name="cornflowerBlue">#6195ED</color>
+<color name="blackFF000000">#FF000000</color>
+<color name="whiteFF">#FFFFFFFF</color>
+<color name="cornflowerBlue6195ED">#6195ED</color>
 
 2.6. Style
 View의 Pascal Case와 Style에 대한 설명을 조합하여 Style 명을 지정한다.
@@ -139,6 +139,13 @@ View의 Pascal Case와 Style에 대한 설명을 조합하여 Style 명을 지�
 2.6.2. 예시
 <style name="LoginEditTextStyle"/>
 <style name="MainDialogStyle"/>
+
+2.7. String
+현재 View이름과 해당하는 String 설명을 조합하여 string명을 지정한다. 이때 lowerCamelCase로 이름을 작성한다.
+
+2.7.1. 예시
+<string name="homeCancel">
+<string name="myPagePlus">
 
 3. Kotlin Naming Convention
 3.1. Class
