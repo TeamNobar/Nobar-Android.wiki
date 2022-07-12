@@ -25,6 +25,12 @@
 ## Commit Message
 별도의 prefix는 없으며 알아보기 쉽게 자세히 적는다.
 
+## issue
+별도의 규칙은 없으며 알아보기 쉽게 자세히 적는다.
+
+## pull request convention
+별도의 규칙은 없으며 알아보기 쉽게 자세히 적는다.
+
 ## Code Review
 fork한 repository에서 작업한 후 Create Pull Request를 원본 repository에 요청한다. 
 서로 code Review 후 merge한다.
